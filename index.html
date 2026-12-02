@@ -288,7 +288,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-siz
       <div class="step"><h3>💬 زرار طلب واتساب</h3><p>عملاؤك يطلبوا من واتساب بضغطة واحدة، من غير ما تحتاج أي إضافات.</p></div>
       <div class="step"><h3>🚫 بدون عمولة على المبيعات</h3><p>مش بناخد نسبة من مبيعاتك زي ما Shopify بيعمل مع بوابات الدفع التالتة.</p></div>
       <div class="step"><h3>🔄 غيّر القالب في أي وقت</h3><p>Wix مابيسمحش تغير القالب بعد ما تبني. عندنا تغيّر براحتك ومحتواك بيفضل.</p></div>
-      <div class="step"><h3>💰 أسعار بالجنيه</h3><p>فاتورتك بالجنيه المصري، مش بالدولار اللي بيزيد كل شوية.</p></div>
+      <div class="step"><h3>💵 أرخص من المنافسين</h3><p>كل خطة أرخص دولار على الأقل من أقرب منافس عالمي، وبدون أي عمولة خفية.</p></div>
     </div>
   </div>
 </section>
@@ -298,12 +298,18 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-siz
     <div class="sec-head">
       <span class="badge">٣ خطط اشتراك</span>
       <h2>أسعار واضحة من غير مفاجآت</h2>
-      <p>ابدأ مجاناً 14 يوم، وألغي في أي وقت. وبدون أي عمولة على مبيعاتك.</p>
+      <p>ابدأ مجاناً 14 يوم، وألغي في أي وقت. كل خطة أرخص دولار على الأقل من أقرب منافس، وبدون أي عمولة على مبيعاتك.</p>
+    </div>
+    <div style="display:flex;justify-content:center;margin-bottom:34px">
+      <div class="tpl-pick" style="max-width:340px;width:100%">
+        <button id="bill-m" class="on" onclick="setBilling('m')">شهري</button>
+        <button id="bill-a" onclick="setBilling('a')">سنوي (وفّر 20%)</button>
+      </div>
     </div>
     <div class="plans">
       <div class="plan">
         <h3>الأساسية</h3>
-        <div class="price">99 <small>ج/شهر</small></div>
+        <div class="price">$<span id="p0">18</span> <small>/شهر</small></div>
         <ul>
           <li>موقع واحد</li>
           <li>20 قالب أساسي</li>
@@ -319,7 +325,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-siz
       <div class="plan hot">
         <span class="tag">الأكثر طلباً 🔥</span>
         <h3>البرو</h3>
-        <div class="price">249 <small>ج/شهر</small></div>
+        <div class="price">$<span id="p1">28</span> <small>/شهر</small></div>
         <ul>
           <li>5 مواقع</li>
           <li>كل القوالب (120+)</li>
@@ -334,7 +340,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-siz
       </div>
       <div class="plan">
         <h3>البيزنس</h3>
-        <div class="price">499 <small>ج/شهر</small></div>
+        <div class="price">$<span id="p2">48</span> <small>/شهر</small></div>
         <ul>
           <li>مواقع غير محدودة</li>
           <li>متجر غير محدود + بوابات دفع</li>
@@ -346,6 +352,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-siz
         <button class="btn btn-g" style="width:100%" onclick="openModal('business')">اختار البيزنس</button>
       </div>
     </div>
+    <p id="bill-note" style="text-align:center;color:var(--mut);font-size:13.5px;margin-top:20px">أسعار شهرية، تقدر تلغي في أي وقت. ضمان استرجاع الفلوس 30 يوم.</p>
   </div>
 </section>
 
@@ -355,7 +362,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-siz
     <div class="faq">
       <details><summary>محتاج أعرف برمجة؟</summary><p>لأ خالص. المحرر كله سحب وإفلات وتعديل مباشر، ولو عندك خبرة فيه وضع متقدم للكود.</p></details>
       <details><summary>أقدر ألغي الاشتراك في أي وقت؟</summary><p>أيوه، الإلغاء بزرار واحد من لوحة التحكم، وموقعك بيفضل شغال لآخر فترة مدفوعة.</p></details>
-      <details><summary>الدفع بيكون إزاي؟</summary><p>فيزا وماستركارد ومحافظ إلكترونية (فودافون كاش وغيرها) عن طريق بوابات دفع آمنة.</p></details>
+      <details><summary>الدفع بيكون إزاي؟</summary><p>فيزا وماستركارد و PayPal لكل العالم، وفي مصر والوطن العربي: فودافون كاش وفوري وانستاباي والدفع عند الاستلام، وكل ده عن طريق بوابات دفع آمنة.</p></details>
       <details><summary>أقدر أنقل موقعي الموجود؟</summary><p>أيوه، في أداة استيراد للمحتوى، وفريق الدعم بيساعدك في النقل مجاناً على خطة برو وأعلى.</p></details>
     </div>
   </div>
@@ -466,6 +473,16 @@ function closeModal(){
 function fakeSignup(){
   document.getElementById('form-view').style.display='none';
   document.getElementById('done-view').style.display='block';
+}
+const MONTHLY=[18,28,48], ANNUAL=[14,22,38];
+function setBilling(m){
+  document.getElementById('bill-m').classList.toggle('on',m==='m');
+  document.getElementById('bill-a').classList.toggle('on',m==='a');
+  const arr=m==='m'?MONTHLY:ANNUAL;
+  for(let i=0;i<3;i++)document.getElementById('p'+i).textContent=arr[i];
+  document.getElementById('bill-note').textContent = m==='m'
+    ? 'أسعار شهرية، تقدر تلغي في أي وقت. ضمان استرجاع الفلوس 30 يوم.'
+    : 'سعر الشهر عند الدفع سنوياً (وفّر 20%). ضمان استرجاع الفلوس 30 يوم.';
 }
 render();
 </script>
